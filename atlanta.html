@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+        const baseHref = isLocal ? '/' : '/my-weather/';
+        document.write(`<base href="${baseHref}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>My Weather App</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+ 
+    <!-- I want a card to display data -->
+    <div class="card mt-2" style="width: 18rem;">
+        <div class="card-body">
+            <h5 class="card-title">AtlantaWeather</h5>
+            <p class="card-text">
+                Latitude: <span id="atlantalatitude">33.7489924</span>°F<br>
+                Longitude: <span id="atlantalongitude">-84.3902644</span> km/h<br>
+                Temperature: <span id="atlantatemp"></span>
+            </p>
+            <div class="card mt-2 shadow bg-light" style="width: 18rem;">
+                <div class="card-body">
+                    <h5 class="card-title
+">More Details</h5>
+                    <p class="card-text">
+                        Temperature: <span id="temp"></span>°C<br>
+                        Wind Speed: <span id="atlantawind"></span> km/h<br>
+                        Weather Code: <span id="atlantacode"></span><br>
+        </div>
+    </div>
+
+    <script src="js/helpers.js"></script>
+    <script src="js/atlanta.js"></script>
+
+</body>
+
+</html>
